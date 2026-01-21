@@ -9,6 +9,9 @@ This project analyzes employment trends in the Transport and Storage sector acro
 - `Visualization/`: Folder containing all generated plots.
 
 ## Data Visualizations
+### 4. Employment Over Time (Line Chart)
+![Line Chart](./Visualization/Line_Chart.png)
+
 ### 1. Employment Distribution (Bar Chart)
 ![Bar Chart](./Visualization/Bar_Chart.png)
 
@@ -18,5 +21,4 @@ This project analyzes employment trends in the Transport and Storage sector acro
 ### 3. Clustering Analysis
 ![Clustering Plot](./Visualization/Clustering_Plot.png)
 
-### 4. Employment Over Time (Line Chart)
-![Line Chart](./Visualization/Line_Chart.png)
+
